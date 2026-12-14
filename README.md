@@ -2,7 +2,7 @@
 ## Creator: Moutaz Mohamed
 
 
-Introduction
+##Introduction
 Unemployment is an indicator of general economic health. However, unemployment doesn’t affect all racial groups or geographic areas equally. Examining how unemployment manifests itself in different racial and geographic populations can help us identify patterns in inequality, economic opportunity, and comparative wealth. Unemployment itself is an important economic measure but viewing unemployment through a racial lens allows us to plainly see racial disparities in unemployment trends. Unemployment's larger impact on minority groups mainly African Americans and Latinos has implications on their ability to obtain employment, accumulate wealth, and avoid debt. I chose to research this topic because it can give us a sense of the general economic health of the nation, our home state of Maryland, and amongst minority groups using statistics and visualization. 
 
 Objectives
